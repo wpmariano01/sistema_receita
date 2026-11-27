@@ -1,14 +1,11 @@
+@import url('variaveis.css');
+
  /* REGRAS GERAIS  */
 
- @font-face {
+@font-face {
      font-family: 'Matcha2';
      src: url('../fonts/Matcha2.otf');
  }
-
- :root{
-    --cor-principal: #967254;
-    --cor-secundaria: #946147;
-}
 
  * {
      box-sizing: border-box;
@@ -163,6 +160,16 @@ Figure a{
     width: 100% !important;
     height: auto;
 }
+
+#titulo{
+    background-image: url(../img/banner.webp);
+    height: 50vh;
+    background-repeat: no-repeat;
+ 
+
+
+}
+    
 
 
 
