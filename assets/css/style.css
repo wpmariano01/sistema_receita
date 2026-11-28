@@ -1,187 +1,168 @@
 @import url('variaveis.css');
 
- /* REGRAS GERAIS  */
+/* REGRAS GERAIS  */
 
 @font-face {
-     font-family: 'Matcha2';
-     src: url('../fonts/Matcha2.otf');
- }
-
- * {
-     box-sizing: border-box;
-    
- }
-
- header {
-     background: var(--cor-secundaria);
-     padding: 20px;
-     border-radius: 10px;
- }
-
- nav a {
-     color: #fff;
-     text-decoration: none
- }
-
- nav ul {
-     list-style: none;
-     display: flex;
-     gap: 20px;
-     padding: 0;
-     text-transform: uppercase;
- }
-
- main {
-     background: #e4e0de;
-     width: 80%;
-     margin: 0 auto;
-     border-radius: 10px;
-     padding: 20px 20px 20px 20px;
-     margin-bottom: 20px;
-     margin-top: 10px;
-
-
-
- }
-
- body {
-     margin: 0;
-     background:var(--cor-principal);
- }
-
- table {
-     width: 80%;
-     margin: 0 auto;
-     margin-bottom: 20px;
-    text-transform: uppercase;
- }
-
- img {
-     width: 50%;
-     height: auto;
-     border-radius: 4px;
-     box-shadow: 10px 0px 50px rgba(0, 0, 0, 0.644);
-     border: 5px solid #a77c66;
-     padding: 5px;
-     
-     
-    
- }
- iframe {
-     width: 300px;
-     height: 300px;
-     border: 5px solid #a77c66;
-     padding: 5px;
-     border-radius: 4px;
-     margin: 0 auto;
-     display: block;
-     margin-bottom: 20px;
-
- }
-
- h2 {
-     text-align: center;
- }
-
- footer {
-     background: #482E21;
-     padding: 15px;
-     text-align: center;
-     color: #fff;
- }
-
- h1 {
-     color: #fffffffd;
-     text-align: center;
-     text-transform: uppercase;
-     font-size: 50px;
-     letter-spacing: 3px;
-     padding-top: 30px;
-     font-family: 'Matcha2';
-     -webkit-text-stroke: 5px black;
-     paint-order: stroke fill;
-    
-     }
-
- h2 {
-     color: #482E21;
- }
-
- ul {
-     text-align: center;
-     list-style: none;
- }
-
- th {
-     background: #945436c7;
-     color: #fff;
-     padding: 5px;
-     border: 2px solid black;
-     border-radius: 10px;
-     text-shadow: 0 0 5px black;
- }
-
- td {
-     padding: 5px;
-     text-align: center;
-     border: 1px solid black;
-     border-radius: 10px;
-
- }
-
- table {
-
-     margin-bottom: 20px;
-     font-size: large;
-     border-color: #25130A;
- }
-
- img {
-     box-shadow: 10px 0px 50px rgba(0, 0, 0, 0.644);
-     
-     
- }
-
- li {
-     padding: 6px;
- }
-
-#midias{
-    display: flex;
-    flex-direction: row;
-    gap: 0px;
+    font-family: 'Matcha2';
+    src: url('../fonts/Matcha2.otf');
 }
 
-img, iframe {
-    width:50%;
-    height: auto;
+* {
+    box-sizing: border-box;
+
+}
+
+header {
+    background: var(--cor-secundaria);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    text-transform: uppercase;
+}
+
+main {
+    background: #e4e0de;
+    width: 80%;
+    margin: 0 auto;
+    border-radius: 10px;
+    padding: 20px 20px 20px 20px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+
+
+
+}
+
+body {
+    margin: 0;
+    background: var(--cor-principal);
+}
+
+table {
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+img {
     border-radius: 4px;
     box-shadow: 10px 0px 50px rgba(0, 0, 0, 0.644);
     border: 5px solid #a77c66;
     padding: 5px;
+
 }
+
+iframe, img {
+    width: 300px;
+    height: 300px;
+    border: 5px solid #a77c66;
+    padding: 5px;
+    border-radius: 4px;
+    margin: 0 auto;
+    display: block;
+    margin-bottom: 20px;
+
+}
+
+h2 {
+    text-align: center;
+}
+
+footer {
+    background: #482E21;
+    padding: 15px;
+    text-align: center;
+    color: #fff;
+}
+
+h1 {
+    color: #fffffffd;
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 50px;
+    letter-spacing: 3px;
+    padding-top: 30px;
+    font-family: 'Matcha2';
+    -webkit-text-stroke: 5px black;
+    paint-order: stroke fill;
+
+}
+
+h2 {
+    color: #482E21;
+}
+
+ul {
+    text-align: center;
+    list-style: none;
+}
+
+th {
+    background: #945436c7;
+    color: #fff;
+    padding: 5px;
+    border: 2px solid black;
+    border-radius: 10px;
+    text-shadow: 0 0 5px black;
+}
+
+td {
+    padding: 5px;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 10px;
+
+}
+
+table {
+
+    margin-bottom: 20px;
+    font-size: large;
+    border-color: #25130A;
+}
+
+
+li {
+    padding: 6px;
+}
+
+
+
+
 
 /* css da pagina index */
 
-figure{
+figure {
     text-align: center;
     background: #2c221d;
     color: #fff;
     text-transform: uppercase;
-    
+
 }
 
-figcaption{
+figcaption {
     padding: 4px;
 }
 
-Figure a{
+Figure a {
     text-decoration: none;
     color: #fff;
 }
 
 
- #receitas{
+#receitas {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
 }
@@ -189,12 +170,12 @@ Figure a{
 
 /* Final do Css do index */
 
-#receitas img{
+#receitas img {
     width: 100% !important;
     height: auto;
 }
 
-#titulo{
+#titulo {
     background-image: url(../img/BANNER.jpg);
     background-size: cover;
     height: 30vh;
@@ -204,5 +185,4 @@ Figure a{
     align-items: center;
     background-attachment: fixed;
     border-radius: 10px;
- }
-
+}

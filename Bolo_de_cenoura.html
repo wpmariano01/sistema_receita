@@ -5,8 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bolo de Cenoura</title>
-    <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/bolo_de_cenoura.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.arrows.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.dots.css" />
 
 
 </Head>
@@ -29,7 +31,7 @@
             <h1>BOLO DE CENOURA</h1>
         </section>
 
-        <section id="resumo preparo">
+        <section id="resumo-preparo">
             <table>
                 <tr>
                     <th>DIFICULDADE</th>
@@ -45,12 +47,25 @@
         </section>
 
         <section id="midias">
-            <img src="assets/img/BOLO_DE_CENOURA.jpg" alt="BOLO DE CENOURA GOSTOSO">
+
+            <div class="f-carousel" id="myCarousel">
+                <div class="f-carousel__slide"> <img src="assets/img/BOLO_DE_CENOURA.jpg" alt="BOLO DE CENOURA GOSTOSO"></div>
+                <div class="f-carousel__slide"> <img src="assets/img/bolo cenoura 2.jfif" alt="bolo cenoura 2"></div>
+                <div class="f-carousel__slide"><img src="assets/img/bolo de cenoura 3.jfif" alt="blo cenoura 3"></div>
+
+            </div>
+
+
+
+
+
 
             <iframe src="https://www.youtube.com/embed/iHHwkmlzE14"
                 title="MELHOR RECEITA DE BOLO DE CENOURA DE TODAS (muito fácil!!!)" frameborder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
 
         </section>
 
@@ -76,7 +91,7 @@
             </ul>
         </section>
 
-        <Section id="preparo">
+        <section id="preparo">
             <h2>Modo de preparo da massa</h2>
             <ol>
                 <li>Higienize, descasque e corte as cenouras em rodelas. É possível substituir o óleo de milho por de
@@ -111,7 +126,7 @@
                 <li>Quando o bolo estiver morno, desenforme e despeje a cobertura por cima;</li>
                 <li>Decore com chocolate granulado. Pode servir quente ou frio.</li>
             </ol>
-        </Section>
+        </section>
 
         <p>Obrigado pela visita</p>
 
@@ -123,6 +138,18 @@
         conteúdo (texto, imagens, vídeos) pode ser reproduzida, distribuída ou transmitida por qualquer forma ou meio
         sem a autorização prévia por escrito do autor.</p>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.arrows.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/carousel/carousel.dots.umd.js"></script>
+    <script>
+        Carousel(document.getElementById("myCarousel"), {
+            // Your custom options
+        }, {
+            Arrows,
+            Dots
+        }).init();
+    </script>
 
 </body>
 
